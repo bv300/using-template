@@ -13,6 +13,7 @@ const projects = [
   { id: 'tem-four', name: 'Template-five', desc: 'The future of online shopping' },
   { id: 'tem-five', name: 'Template-six', desc: 'Scale your business globally' },
   { id: 'tem-two', name: 'Template-seven', desc: 'Unlock insights from your data' },
+  { id: 'tem-eight', name: 'Template-eight', desc: 'An editorial pasta atelier with a scroll-led story' },
 ];
 
 export default function Home() {

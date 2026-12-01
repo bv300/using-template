@@ -5,19 +5,21 @@
   "scripts": {
     "predev": "npm install",
     "dev": "next dev",
+    "dev:tem-eight": "vite --config vite.tem-eight.config.mts",
     "build": "next build",
+    "build:tem-eight": "tsc -p template-eight/tsconfig.json --noEmit && vite build --config vite.tem-eight.config.mts",
     "start": "next start",
     "lint": "eslint"
   },
   "dependencies": {
+    "@gsap/react": "^2.1.0",
+    "framer-motion": "^12.0.0",
+    "gsap": "^3.12.5",
+    "lucide-react": "^0.470.0",
     "next": "16.3.4",
     "react": "19.2.8",
     "react-dom": "19.2.8",
-    "gsap": "^3.12.5",
-    "@gsap/react": "^2.1.0",
     "react-icons": "^5.0.1",
-    "framer-motion": "^12.0.0",
-    "lucide-react": "^0.470.0",
     "swiper": "^11.2.0"
   },
   "devDependencies": {
@@ -28,6 +30,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.3.4",
     "tailwindcss": "^4",
-    "typescript": "^5"
+    "typescript": "^5",
+    "vite": "^8.4.0"
   }
 }
