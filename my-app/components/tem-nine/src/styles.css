@@ -23,6 +23,6 @@
 #tem-nine-app .hero-image{opacity:0;animation:none;transition:opacity .7s ease;will-change:opacity}
 #tem-nine-app .hero-image.is-active{opacity:1}
 #tem-nine-app .hero-scroll-track{position:relative;z-index:0}
-#tem-nine-app .hero-scroll-marker{height:clamp(260px,42svh,380px);pointer-events:none}
+/* #tem-nine-app .hero-scroll-marker{height:clamp(260px,42svh,380px);pointer-events:none} */
 #tem-nine-app .hero-scroll{display:grid}
 @media(prefers-reduced-motion:reduce){#tem-nine-app .hero-image{transition:none}#tem-nine-app .hero-stage{position:relative;top:auto}#tem-nine-app .hero-scroll-track{display:none}#tem-nine-app .hero-image:not(.is-active){display:none}}

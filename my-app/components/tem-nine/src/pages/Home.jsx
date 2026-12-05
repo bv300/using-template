@@ -23,12 +23,15 @@ function TripFinder() {
 }
 
 function HeroScrollShowcase({ activeHeroImage, heroRef }) {
+  const activeSlideIndex = Number.isInteger(activeHeroImage) && heroSlides[activeHeroImage] ? activeHeroImage : 0
+  const activeSlide = heroSlides[activeSlideIndex] ?? heroSlides[0]
+
   return <section className="hero" ref={heroRef} aria-label="Travel inspiration">
     <div className="hero-stage">
-      {heroSlides.map((slide, index) => <img key={slide.src} className={`hero-image${index === activeHeroImage ? ' is-active' : ''}`} src={slide.src} alt={slide.alt} aria-hidden={index !== activeHeroImage} fetchPriority={index === 0 ? 'high' : 'auto'} />)}
+      {heroSlides.map((slide, index) => <img key={slide.src} className={`hero-image${index === activeSlideIndex ? ' is-active' : ''}`} src={slide.src} alt={slide.alt} aria-hidden={index !== activeSlideIndex} fetchPriority={index === 0 ? 'high' : 'auto'} />)}
       <div className="hero-shade" />
       <div className="hero-content"><div className="hero-eyebrow"><span /> OPEN ATLAS JOURNEYS</div><h1>Your next trip,<br /><em>made simple.</em></h1><p>Browse sample trips, compare ideas, and plan a holiday around your dates and interests with Open Atlas.</p><div className="button-row"><Link to="/packages" className="button button-cream">View holiday packages<ArrowUpRight size={18} /></Link><WhatsAppLink className="hero-whatsapp">Chat with us</WhatsAppLink></div></div>
-      <div className="hero-side-note"><span>TRAVEL IDEAS</span><div /><span>{String(activeHeroImage + 1).padStart(2, '0')} / 03 | {heroSlides[activeHeroImage].label}</span></div>
+      <div className="hero-side-note"><span>TRAVEL IDEAS</span><div /><span>{String(activeSlideIndex + 1).padStart(2, '0')} / {String(heroSlides.length).padStart(2, '0')} | {activeSlide?.label ?? 'Travel ideas'}</span></div>
       <div className="hero-postcard"><span className="postcard-icon"><MoveUpRight size={21} /></span><div><small>TRAVEL SUPPORT</small><span>Plan your trip with us.</span></div></div>
       <a className="hero-scroll" href="#discover" aria-label="Scroll to popular destinations"><ArrowDown size={18} /></a>
     </div>
@@ -83,7 +86,9 @@ export default function Home() {
         const stickyTop = Number.parseFloat(getComputedStyle(stage).top) || 0
         const heroStart = hero.getBoundingClientRect().top + window.scrollY - stickyTop
         const progress = Math.max(0, window.scrollY - heroStart)
-        const nextImage = Math.min(heroSlides.length - 1, Math.floor(progress / marker.offsetHeight))
+        const markerHeight = marker.offsetHeight
+        if (!Number.isFinite(progress) || markerHeight <= 0 || heroSlides.length === 0) return
+        const nextImage = Math.max(0, Math.min(heroSlides.length - 1, Math.floor(progress / markerHeight)))
         setActiveHeroImage(current => current === nextImage ? current : nextImage)
       })
     }
