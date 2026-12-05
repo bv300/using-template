@@ -1,0 +1,288 @@
+#tem-nine-app {
+  min-width: 320px;
+  box-sizing: border-box;
+}
+
+#tem-nine-app .template-nine-loading {
+  display: grid;
+  min-height: 100svh;
+  place-items: center;
+  background: var(--cream);
+  color: var(--ink);
+  font: 500 14px Arial, Helvetica, sans-serif;
+}
+
+#tem-nine-app .brand > .brand-wordmark {
+  font-size: 26px;
+  line-height: 1;
+  font-weight: 600;
+  letter-spacing: -1.4px;
+}
+
+#tem-nine-app .brand > .brand-wordmark b {
+  color: #f27a00;
+  font-weight: 600;
+}
+
+#tem-nine-app .brand > .brand-wordmark small {
+  display: block;
+  margin-top: 8px;
+  font-size: 7px;
+  letter-spacing: 2px;
+  line-height: 1;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+#tem-nine-app .brand > .brand-symbol {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  flex-shrink: 0;
+  color: var(--teal);
+}
+
+#tem-nine-app .brand > .brand-symbol svg {
+  width: 100%;
+  height: 100%;
+}
+
+#tem-nine-app .brand-footer > .brand-wordmark {
+  font-size: 34px;
+}
+
+#tem-nine-app .contact-map-section {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: 48px;
+}
+
+#tem-nine-app .contact-map-copy h2 {
+  margin-top: 18px;
+  font-size: 42px;
+}
+
+#tem-nine-app .contact-map-copy > p {
+  margin-top: 18px;
+  overflow-wrap: anywhere;
+}
+
+#tem-nine-app .contact-map-copy .button {
+  margin-top: 24px;
+}
+
+#tem-nine-app .contact-map {
+  display: block;
+  width: 100%;
+  height: 370px;
+  border: 0;
+  border-radius: 12px;
+  background: #edf2fc;
+}
+
+#tem-nine-app .about-purpose {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+#tem-nine-app .about-purpose .value-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+#tem-nine-app .about-purpose .eyebrow {
+  margin-top: 18px;
+}
+
+#tem-nine-app .about-purpose .value-card p {
+  margin-top: 14px;
+}
+
+#tem-nine-app .about-reasons .company-signoff {
+  margin-top: 26px;
+  text-align: right;
+  font-family: var(--serif);
+  font-size: 22px;
+}
+
+#tem-nine-app .footer-map-link {
+  align-items: center;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+#tem-nine-app .footer-map-link:hover {
+  color: var(--teal);
+  text-decoration: underline;
+}
+
+@media (max-width: 760px) {
+  #tem-nine-app .nav-wrap {
+    gap: 10px;
+  }
+
+  #tem-nine-app .brand > .brand-wordmark {
+    font-size: 25px;
+  }
+
+  #tem-nine-app .brand > .brand-wordmark small {
+    font-size: 6px;
+    letter-spacing: 1.7px;
+  }
+
+  #tem-nine-app .brand > .brand-symbol {
+    width: 30px;
+    height: 30px;
+  }
+
+  #tem-nine-app .brand-footer > .brand-wordmark {
+    font-size: 28px;
+  }
+
+  #tem-nine-app .contact-map-section {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+
+  #tem-nine-app .contact-map {
+    height: 310px;
+  }
+
+  #tem-nine-app .about-purpose {
+    grid-template-columns: 1fr;
+  }
+}
+
+#tem-nine-app {
+  --action-orange: #c45500;
+  --action-orange-hover: #a94400;
+}
+
+#tem-nine-app .button.button-primary,
+#tem-nine-app .button.button-cream,
+#tem-nine-app .button.button-outline,
+#tem-nine-app .floating-whatsapp {
+  background: var(--action-orange);
+  border-color: var(--action-orange);
+  color: #fff;
+}
+
+#tem-nine-app .button.button-primary:hover,
+#tem-nine-app .button.button-cream:hover,
+#tem-nine-app .button.button-outline:hover,
+#tem-nine-app .floating-whatsapp:hover {
+  background: var(--action-orange-hover);
+  border-color: var(--action-orange-hover);
+  color: #fff;
+}
+
+#tem-nine-app .filter-pill {
+  background: #fff1e5;
+  border-color: #df8b4b;
+  color: #a94400;
+}
+
+#tem-nine-app .filter-pill:hover,
+#tem-nine-app .filter-pill.active {
+  background: var(--action-orange);
+  border-color: var(--action-orange);
+  color: #fff;
+}
+
+#tem-nine-app .icon-button {
+  background: var(--action-orange);
+  color: #fff;
+}
+
+#tem-nine-app .icon-button:hover {
+  background: var(--action-orange-hover);
+  color: #fff;
+}
+
+#tem-nine-app .text-link,
+#tem-nine-app .back-top,
+#tem-nine-app .service-arrow {
+  color: var(--action-orange);
+}
+
+#tem-nine-app .hero-whatsapp {
+  color: #ffbc76;
+  border-color: #ffbc76;
+}
+
+#tem-nine-app .hero-whatsapp:hover {
+  color: #fff;
+}
+
+#tem-nine-app .hero-scroll,
+#tem-nine-app .round-arrow,
+#tem-nine-app .package-image-arrow {
+  background: var(--action-orange);
+  border-color: var(--action-orange);
+  color: #fff;
+}
+
+#tem-nine-app .services-grid .service-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  min-height: 0;
+  padding: 0;
+}
+
+#tem-nine-app .service-card-image {
+  width: 100%;
+  height: clamp(140px, 14vw, 200px);
+  overflow: hidden;
+  background: #e5eaf3;
+}
+
+#tem-nine-app .service-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .55s ease;
+}
+
+#tem-nine-app .service-card:hover .service-card-image img {
+  transform: scale(1.05);
+}
+
+#tem-nine-app .service-card-content {
+  position: relative;
+  flex: 1;
+  padding: 26px 27px 55px;
+}
+
+#tem-nine-app .services-grid .service-card h3 {
+  margin-top: 18px;
+}
+
+#tem-nine-app .services-grid .service-card p {
+  max-width: none;
+}
+
+#tem-nine-app .services-grid .service-icon {
+  background: #fff1e5;
+  color: var(--action-orange);
+}
+
+@media (max-width: 760px) {
+  #tem-nine-app .service-card-content {
+    padding: 22px 24px 52px;
+  }
+}
+
+@media (max-width: 480px) {
+  #tem-nine-app .service-card-content {
+    padding: 17px 15px 45px;
+  }
+
+  #tem-nine-app .services-grid .service-card h3 {
+    margin-top: 15px;
+  }
+}
